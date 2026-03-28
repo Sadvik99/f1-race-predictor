@@ -1,0 +1,4 @@
+f1_cache/
+*.sqlite
+.ipynb_checkpoints/
+venv/
